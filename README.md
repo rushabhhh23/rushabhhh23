@@ -2,7 +2,7 @@
 HOW TO USE
 1. Public repo banavo jenu naam exactly: rushabhhh23  (tamara username jevu j)
 2. Aa badhi files repo ni ROOT ma upload karo (koi folder nahi):
-   README.md, banner.gif, globe.gif, skills.svg, work-overview.svg,
+   README.md, banner.gif, globe.gif, skills.svg, featured-work.svg,
    social-portfolio.gif, social-linkedin.gif, social-upwork.gif, social-fiverr.gif, social-email.gif
 3. README.md ma je YOUR_... placeholders che te tamara real links thi replace karo
 -->
@@ -81,7 +81,7 @@ I'm very passionate about: **web development 🌐 · WordPress and Shopify theme
 ## 📂 Featured Work
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/rushabhhh23/rushabhhh23/main/work-overview.svg" width="100%" alt="Work overview: what I build, industries I have worked in and my focus areas" />
+  <img src="https://raw.githubusercontent.com/rushabhhh23/rushabhhh23/main/featured-work.svg" width="100%" alt="Featured work: custom WordPress themes, Shopify theme design, Figma to pixel-perfect code, and websites for real businesses" />
 </div>
 
 <!-- Jyare real projects public repo ma hoy tyare aa 3 projects replace karo -->
