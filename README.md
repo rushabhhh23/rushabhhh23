@@ -85,12 +85,12 @@ I'm very passionate about: **web development 🌐 · WordPress and Shopify theme
 </div>
 
 <!-- Jyare real projects public repo ma hoy tyare aa 3 projects replace karo -->
-
+<!--
 > **Custom WordPress Theme** · Hand-coded PHP theme, Figma to WordPress · [View →](https://github.com/rushabhhh23/YOUR_REPO_1)
 >
 > **Tailwind Landing Page** · Responsive marketing page built from Figma · [View →](https://github.com/rushabhhh23/YOUR_REPO_2)
 >
-> **Shopify Theme** · Jewellery storefront theme design · [View →](https://YOUR_PORTFOLIO_URL)
+> **Shopify Theme** · Jewellery storefront theme design · [View →](https://YOUR_PORTFOLIO_URL) -->
 
 <!-- STATS SECTION (abhi band che). Jyare repos public hoy ane commits thay tyare
      aa comment ni pehli ane chhelli line kadhi nakho, to stats cards dekhase.
